@@ -9,15 +9,22 @@ Penentuan dosis obat pasien dalam dunia medis memerlukan ketelitian tinggi guna 
 ALGORITMA
 
 1.Mulai & Inisialisasi: Tetapkan total_pasien = 0, total_ditolak = 0, dan ulang = "Y".
+
 2.Cek Perulangan (while): Selama ulang = "Y" (atau "y"), jalankan langkah 3 sampai 6. Jika tidak, langsung lompat ke langkah 7.
+
 3.Input Data: Masukkan nama pasien (pasien), berat badan (bb), fungsi ginjal (crcl), dan status alergi (alergi).
+
 4.Hitung & Evaluasi Dosis (if-else):
+
           Hitung dosis dasar: dosis = bb * 10.
           Jika alergi (Y): dosis = 0, status = "DITOLAK (Kontraindikasi Alergi)", dan total_ditolak bertambah 1.
           Jika tidak alergi & crcl < 50: dosis = dosis * 0.5 dan status = "Dosis Disesuaikan (Risiko Ginjal)".
           Jika tidak alergi & crcl >= 50: dosis tetap (100%) dan status = "Dosis Standar (Normal)".
+          
 5.Tampilkan Hasil: Tambah total_pasien sebanyak 1, lalu cetak pasien, dosis, dan status.
+
 6.Konfirmasi Ulang: Input pilihan ulang (Y/N), lalu kembali ke langkah 2.
+
 7.Rekapitulasi & Selesai: Cetak total_pasien dan total_ditolak, lalu program selesai.
 
 FLOWCHART
