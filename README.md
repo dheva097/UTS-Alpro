@@ -28,4 +28,5 @@ ALGORITMA
 7.Rekapitulasi & Selesai: Cetak total_pasien dan total_ditolak, lalu program selesai.
 
 FLOWCHART
-<img width="898" height="1366" alt="image" src="https://github.com/user-attachments/assets/064ffd57-6ea4-4e68-890b-7b3e56c54d00" />
+<img width="898" height="1366" alt="image" src="https://github.com/user-attachments/assets/b53e2fd3-b101-47c9-9dc8-4e9856a21e03" />
+
